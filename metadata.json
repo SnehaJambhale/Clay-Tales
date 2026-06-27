@@ -1,0 +1,6 @@
+{
+  "name": "Clay Tales",
+  "description": "Handmade Clay Art Portfolio & E-commerce website specializing in cute handcrafted keychains, custom art, and personalized gifts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
